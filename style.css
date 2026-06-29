@@ -1,0 +1,791 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    width: 100%;
+    height: 100%;
+    font-family: sans-serif;
+}
+
+main{
+    height: 100vh;
+    width: 100%;
+    padding: 10px 50px;
+    background-color: white;
+}
+
+nav{
+    height: 15%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav .left{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+nav .left img{
+    font-size: 35px;
+}
+
+nav .left p{
+    font-size: 17px;
+}
+nav .left span{
+    font-size: 10px;
+    background-color: antiquewhite;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+nav .right{
+    display: flex;
+    gap: 30px;
+    font-size: 10px;
+    align-items: center;
+}
+
+nav .right p span{
+    background-color: antiquewhite;
+    padding: 2px;
+    border-radius: 10px;
+
+}
+
+nav .right button{
+    font-size: 12px;
+    padding: 8px 10px;
+    border: 1px solid black;
+    background-color: white;
+    border-radius: 20px;
+}
+
+nav .right button:hover{
+    color: white;
+    background-color: black;
+}
+
+nav .right p{
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+}
+
+nav .right p::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+
+    width: 100%;
+    height: 1.5px;
+    background-color: black;
+
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.35s ease;
+}
+
+nav .right p:hover::after{
+    transform: scaleX(1);
+}
+
+nav .right button{
+    transition: all 0.3s ease;
+}
+
+.line{
+    height: 1px;
+    width: 100%;
+    background-color: rgb(179, 179, 179);
+    opacity: 0.3;
+
+}
+
+.section1{
+    height: 85%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+
+.section1 h1{
+    font-size: 75px;
+    font-weight: 100;
+}
+
+.section1 button{
+    background-color: black;
+    color: white;
+    border: none;
+    font-size: 11px;
+    width: fit-content;
+    padding: 10px 15px;
+    border-radius: 20px;
+    transform: translateY(70%);
+}
+
+.about{
+    display: flex;
+    height: 70%;
+    width: 100%;
+    gap: 20px;
+}
+
+.about .box{
+    height: 80%;
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 25px;
+    padding: 30px;
+    background-color: rgb(237, 237, 237);
+}
+
+.about .box h3{
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.about .box p{
+    font-size: 12px;
+}
+
+.small{
+    height: 10%;
+    padding: 20px 0;
+    font-size: 10px;
+}
+
+.heading{
+    height: 20%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.heading h3{
+    font-size: 35px;
+    font-weight: 300;
+}
+
+.heading button{
+    font-size: 10px;
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: 1px solid black;
+    background-color: white;
+}
+
+.heading button:hover{
+    color: white;
+    background-color: black;
+}
+
+.section2{
+    height: 140%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.section2 .up{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    
+}
+
+.section2 .up .two{
+    height: 100%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+
+.section2 .up .two .image{
+    height: 90%;
+    width: 100%;
+    overflow: hidden;
+}
+
+.section2 .up .two .image img{
+    height: 400px;
+    width: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+.section2 .up .two .image:hover img{
+    transform: scale(1.1);
+}
+
+.section2 .up .two .info{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 0;
+    font-size: 14px;
+}
+
+.section2 .up .two .info button{
+    font-size: 10px;
+    padding: 5px;
+    border-radius: 20px;
+    border: 1px solid black;
+    background-color: white;
+}
+
+.section2 .up .two .info button:hover{
+    background-color: black;
+    color: white;
+}
+
+.small2{
+    padding: 120px 0 20px 0;
+    font-size: 10px;
+}
+
+.card{
+    height: 50%;
+    width: 100%;
+    display: flex;
+    gap: 20px;
+}
+
+.card .box{
+    padding-left: 40px;
+    padding-top: 40px;
+    background-color: rgb(221, 224, 244);
+    height: 100%;
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.card .box h3{
+    font-size: 8px;
+    font-weight: 300;
+}
+
+.card .box p{
+    font-size: 16px;
+}
+
+.card .box button{
+    width: fit-content;
+    font-size: 12px;
+    padding: 10px 20px;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    transform: translateY(200%);
+}
+
+.card .box2{
+    padding-left: 40px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    background-color: rgb(221, 224, 244);
+    height: 100%;
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.card .box2 h3{
+    font-size: 13px;
+    font-weight: 300;
+}
+
+.card .box2 p{
+    font-size: 16px;
+}
+
+.card .box2:nth-child(2){
+    background-color: rgb(205, 231, 205);
+}
+
+.card .box2:nth-child(3){
+    background-color: rgb(207, 207, 207);
+}
+
+.card .box2:nth-child(4){
+    background-color: white;
+}
+
+
+.card2{
+
+    height: 70%;
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    padding: 70px 0;
+}
+
+.card2 .box2{
+    padding-left: 40px;
+    padding-top: 40px;
+    background-color: rgb(221, 224, 244);
+    height: 100%;
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.card2 .box h3{
+    font-size: 8px;
+    font-weight: 300;
+}
+
+.card2 .box p{
+    font-size: 16px;
+}
+
+.card2 .box button{
+    width: fit-content;
+    font-size: 12px;
+    padding: 10px 20px;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    transform: translateY(200%);
+}
+
+.card2 .box2{
+    padding-left: 40px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    background-color: rgb(221, 224, 244);
+    height: 100%;
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.card2 .box2 h3{
+    font-size: 13px;
+    font-weight: 300;
+}
+
+.card2 .box2 p{
+    font-size: 16px;
+}
+
+.card2 .box2:nth-child(1){
+    background-color: white;
+}
+
+.card2 .box2:nth-child(2){
+    background-color: rgb(207, 207, 207);
+}
+
+.card2 .box2:nth-child(3){
+    background-color: rgb(255, 241, 209);
+}
+
+.card2 .box2:nth-child(4){
+    background-color: rgb(255, 251, 194);
+}
+
+.about2{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding-left: 270px;
+    padding-top: 50px;
+    gap: 60px;
+}
+
+.about2 .up h2{
+    font-size: 38px;
+    font-weight: 500;
+}
+
+.about2 .down{
+    gap: 40px;
+    width: 70%;
+    display: flex;
+    font-size: 13px;
+    line-height: 20px;
+}
+
+.card3{
+    height: 90%;
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    padding: 70px 0;
+}
+
+.card3 .box{
+    height: 100%;
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+
+.card3 .box:nth-child(1){
+    background-color: rgb(238, 255, 238);
+    padding: 50px 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.card3 .box:nth-child(1) h3{
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.card3 .box:nth-child(1) p{
+    font-size: 25px;
+}
+
+.card3 .box:nth-child(1) span{
+    font-size: 12px;
+    opacity: 0.4;
+}
+
+.card3 .box:nth-child(1) button{
+    width: fit-content;
+    font-size: 12px;
+    padding: 10px 20px;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    transform: translateY(50%);
+}
+
+.card3 .box .image{
+    position: relative;
+    overflow: hidden;
+}
+
+.card3 .box .image img{
+    height: 380px;
+    width: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .6s cubic-bezier(.22,1,.36,1);
+    
+}
+
+/* .card3 .box:hover .image img{
+    transform: scale(1.08);
+} */
+
+.card3 .box .social{
+    position: absolute;
+    left: 50%;
+    bottom: 30px;
+
+    display: flex;
+    gap: 15px;
+
+    transform: translate(-50%,100px);
+    opacity: 0;
+
+    transition: all .5s cubic-bezier(.22,1,.36,1);
+}
+
+.card3 .box .social i{
+    width: 30px;
+    height: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: black;
+    color: white;
+    border-radius: 50%;
+
+    font-size: 15px;
+    cursor: pointer;
+    transform: translateX(150%);
+}
+
+.card3 .box:hover .social{
+    transform: translate(-50%,40%);
+    opacity: 1;
+}
+
+.card3 .box .info{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card3 .box .info p{
+    font-size: 14px;
+}
+
+.card3 .box .info button{
+    font-size: 10px;
+    padding: 5px 10px;
+    border-radius: 20px;
+    border: 1px solid black;
+    background-color: white;
+}
+
+
+.card3 .box .info button:hover{
+    color: white;
+    background-color: black;
+}
+
+.about3{
+    height: 70%;
+    width: 100%;
+    display: flex;
+    padding-left: 340px;
+    padding-top: 70px;
+    gap: 70px;
+}
+
+.about3 .info{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.about3 .info h3{
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.about3 .info p{
+    font-size: 12px;
+}
+
+.section4{
+    height: 80%;
+    width: 100%;
+    background-color: rgb(210, 225, 210);
+    display: flex;
+    padding: 100px 60px;
+    gap: 250px;
+}
+
+.section4 .left p{
+    font-size: 11px;
+}
+
+.section4 .right{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.section4 .right h1{
+    font-size: 40px;
+    font-weight: 300;
+    line-height: 49px;
+}
+
+.section4 .right p{
+    font-size: 15px;
+}
+
+.section4 .right button{
+    width: fit-content;
+    font-size: 11px;
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: 1px solid black;
+    color: white;
+    background-color: black;
+}
+
+.card4{
+    height: 70%;
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    
+}
+
+
+
+.card4 .box{
+    height: 100%;
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    
+}
+
+.card4 .box .image{
+    height: 70%;
+    width: 100%;
+    overflow: hidden;
+   
+}
+
+.card4 .box .image img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+
+}
+
+.card4 .box .image:hover img{
+    transform: scale(1.1);
+}
+
+.card4 .box .info{
+    display: flex;
+    font-size: 15px;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card4 .box .info .meow{
+    font-size: 12px;
+}
+
+footer{
+    display: flex;
+    height: 75%;
+    width: 100%;
+
+}
+
+footer .left{
+    height: 100%;
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding-top: 50px;
+}
+
+footer .left .up img{
+    height: 20px;
+}
+
+footer .left .down{
+    display: flex;
+    gap: 10px;
+}
+
+footer .left .down i{
+    background-color: rgb(189, 233, 255);
+    padding: 5px;
+    border-radius: 50%;
+}
+
+footer .right{
+    display: flex;
+    height: 100%;
+    width: 75%;
+    gap: 20px;
+    padding-top: 60px;
+}
+
+footer .right .box{
+    font-size: 10px;
+    font-weight: 300;
+    height: 100%;
+    width: 33%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+footer .right .box button{
+    width: fit-content;
+    font-size: 12px;
+    padding: 15px 20px;
+    color: white;
+    background-color: black;
+    border: none;
+    border-radius: 20px;
+}
+
+footer .right .box p{
+    position: relative;
+    display: inline-block;
+    width: fit-content;
+    cursor: pointer;
+}
+
+footer .right .box p::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+
+    width: 100%;
+    height: 1px;
+
+    background-color: black;
+
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.45s cubic-bezier(.22,1,.36,1);
+}
+
+footer .right .box p:hover::after{
+    transform: scaleX(1);
+}
+
+.end{
+    height: 10%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.end .left{
+    font-size: 10px;
+}
+
+.end .left p{
+    opacity: 0.6;
+}
+
+.end .left p span{
+    text-decoration: underline;
+    opacity: 1;
+}
+
+.end .right{
+    display: flex;
+    gap: 20px;
+    font-size: 10px;
+    opacity: 0.6;
+}
